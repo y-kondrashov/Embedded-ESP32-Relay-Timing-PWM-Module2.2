@@ -61,7 +61,6 @@ void setup() {
     attachInterrupt(digitalPinToInterrupt(CONTACT_PIN), contactChanged, CHANGE);
 
     Serial.println("Вимірювання затримки реле: 10 увімкнень і 10 вимкнень");
-    Serial.println("Підключіть COM до GND, NO до GPIO16.");
 }
 
 void loop() {
